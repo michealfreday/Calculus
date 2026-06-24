@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculus – Full Step‑by‑Step Solutions</title>
+    <!-- MathJax from Cloudflare (stable) -->
+    <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.js">
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+            background: #f1f5f9;
+            padding: 2rem 1rem;
+            color: #0f172a;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+        .header h1 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #0f172a;
+        }
+        .header h1 span {
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            padding: 0 0.8rem;
+            border-radius: 12px;
+            color: white;
+        }
+        .header p {
+            color: #475569;
+            font-size: 1.1rem;
+            margin-top: 0.3rem;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 1rem;
+        }
+        .section {
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            padding: 1.8rem 2rem;
+            margin-bottom: 2rem;
+            border-left: 6px solid #3b82f6;
+        }
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #0f172a;
+        }
+        .badge {
+            background: #64748b;
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 500;
+            padding: 0.1rem 1rem;
+            border-radius: 30px;
+        }
+        .qa-grid {
+            display: grid;
+            grid-template-columns: 1fr 2.2fr;
+            gap: 0.8rem 1.5rem;
+            align-items: start;
+        }
+        @media (max-width: 700px) {
+            .qa-grid {
+                grid-template-columns: 1fr;
+                gap: 0.2rem;
+            }
+            .qa-answer {
+                margin-bottom: 1.2rem;
+                padding-left: 0.8rem;
+                border-left: 3px solid #22c55e;
+            }
+            .qa-question {
+                font-weight: 600;
+                margin-top: 0.8rem;
+            }
+        }
+        .qa-item {
+            border-bottom: 1px solid #f1f5f9;
+            padding: 0.6rem 0;
+        }
+        .qa-item:last-child {
+            border-bottom: none;
+        }
+        .qa-question {
+            font-weight: 500;
+            color: #1e293b;
+            font-size: 1rem;
+            padding-right: 0.5rem;
+        }
+        .qa-answer {
+            color: #0f172a;
+            font-size: 0.97rem;
+            background: #f8fafc;
+            padding: 0.6rem 1rem;
+            border-radius: 8px;
+            border-left: 4px solid #22c55e;
+        }
+        .qa-answer .ans-label {
+            font-weight: 700;
+            color: #16a34a;
+            margin-right: 0.4rem;
+            display: block;
+            margin-bottom: 0.3rem;
+        }
+        .step {
+            display: block;
+            padding: 0.15rem 0 0.15rem 1.2rem;
+            position: relative;
+        }
+        .step::before {
+            content: "▸";
+            color: #3b82f6;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .final-box {
+            background: #fef9c3;
+            padding: 0.1rem 0.8rem;
+            border-radius: 6px;
+            display: inline-block;
+            border: 1px solid #fde047;
+            font-weight: 600;
+            color: #854d0e;
+            margin-top: 0.2rem;
+        }
+        .note-box {
+            background: #eff6ff;
+            border-radius: 14px;
+            padding: 1.2rem 1.8rem;
+            margin-top: 2rem;
+            border-left: 6px solid #f59e0b;
+            color: #78350f;
+        }
+        .note-box strong {
+            color: #b45309;
+        }
+        .note-box ul {
+            padding-left: 1.5rem;
+            margin-top: 0.4rem;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h1>📐 <span>Calculus</span> – Full Step‑by‑Step Solutions</h1>
+            <p>Complete problem set with detailed derivations for every question.</p>
+        </div>
+
+        <!-- ========== 1. LIMITS ========== -->
+        <div class="section">
+            <div class="section-title">1. Limits <span class="badge">6 problems</span></div>
+            <div class="qa-grid">
+                <!-- 1.1 -->
+                <div class="qa-item qa-question">① \(\displaystyle \lim_{y \to 0} \frac{\sin 3y}{4y}\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">Use \(\lim_{\theta\to0}\frac{\sin\theta}{\theta}=1\).</span>
+                    <span class="step">\(\frac{\sin 3y}{4y} = \frac{3}{4}\cdot\frac{\sin 3y}{3y}\).</span>
+                    <span class="step">Limit = \(\frac{3}{4}\cdot 1 = \frac{3}{4}\).</span>
+                    <span class="final-box">Answer: \(\frac{3}{4}\)</span>
+                </div>
+
+                <!-- 1.2 -->
+                <div class="qa-item qa-question">② \(\displaystyle \lim_{t \to 0} \frac{2t}{\tan t}\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">\(\frac{2t}{\tan t} = 2\cdot\frac{t}{\sin t}\cdot\cos t\).</span>
+                    <span class="step">As \(t\to0\), \(\frac{t}{\sin t}\to1\), \(\cos t\to1\).</span>
+                    <span class="step">Limit = \(2\cdot1\cdot1 = 2\).</span>
+                    <span class="final-box">Answer: \(2\)</span>
+                </div>
+
+                <!-- 1.3 -->
+                <div class="qa-item qa-question">③ \(\displaystyle \lim_{x \to 0} \frac{\sin 5x}{\sin 4x}\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">\(\frac{\sin 5x}{\sin 4x} = \frac{5}{4}\cdot\frac{\sin 5x}{5x}\cdot\frac{4x}{\sin 4x}\).</span>
+                    <span class="step">Both fractions →1, so limit = \(\frac{5}{4}\).</span>
+                    <span class="final-box">Answer: \(\frac{5}{4}\)</span>
+                </div>
+
+                <!-- 1.4 -->
+                <div class="qa-item qa-question">④ \(\displaystyle \lim_{x \to \pi} \sin(x - \sin x)\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">Direct substitution: \(x-\sin x \to \pi - 0 = \pi\).</span>
+                    <span class="step">\(\sin \pi = 0\).</span>
+                    <span class="final-box">Answer: \(0\)</span>
+                </div>
+
+                <!-- 1.5 -->
+                <div class="qa-item qa-question">⑤ \(\displaystyle \lim_{x \to 0} \frac{3x - \sin x}{x}\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">\(\frac{3x - \sin x}{x} = 3 - \frac{\sin x}{x}\).</span>
+                    <span class="step">As \(x\to0\), \(\frac{\sin x}{x}\to1\), so limit = \(3-1=2\).</span>
+                    <span class="final-box">Answer: \(2\)</span>
+                </div>
+
+                <!-- 1.6 -->
+                <div class="qa-item qa-question">⑥ \(\displaystyle \lim_{x \to 0} \frac{x - \sin x}{x^3}\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">Taylor: \(\sin x = x - \frac{x^3}{6} + \cdots\).</span>
+                    <span class="step">Then \(x - \sin x = \frac{x^3}{6} - \cdots\).</span>
+                    <span class="step">Divide by \(x^3\): \(\frac16 - \cdots \to \frac16\).</span>
+                    <span class="final-box">Answer: \(\frac{1}{6}\)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== 2. CONTINUITY ========== -->
+        <div class="section">
+            <div class="section-title">2. Continuity Conditions <span class="badge">2 problems</span></div>
+            <div class="qa-grid">
+                <div class="qa-item qa-question">① \(f(x)=\begin{cases}a^2x-2a,&x\ge2\\12,&x<2\end{cases}\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">At \(x=2\): \(a^2(2)-2a = 12 \Rightarrow 2a^2-2a-12=0\).</span>
+                    <span class="step">\(a^2-a-6=0 \Rightarrow (a-3)(a+2)=0\).</span>
+                    <span class="final-box">Answer: \(a=3\) or \(a=-2\)</span>
+                </div>
+                <div class="qa-item qa-question">② \(g(x)=\begin{cases}x,&x<-2\\ax^2,&x\ge-2\end{cases}\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">At \(x=-2\): left = \(-2\), right = \(a(-2)^2 = 4a\).</span>
+                    <span class="step">Set \(-2=4a \Rightarrow a=-\frac12\).</span>
+                    <span class="final-box">Answer: \(a=-\frac12\)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== 3. HORIZONTAL ASYMPTOTES ========== -->
+        <div class="section">
+            <div class="section-title">3. Horizontal Asymptotes <span class="badge">2 problems</span></div>
+            <div class="qa-grid">
+                <div class="qa-item qa-question">① \(\displaystyle f(x)=\frac{5x^2+8x-3}{3x^2+2}\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">Degrees equal → ratio of leading coefficients: \(\frac{5}{3}\).</span>
+                    <span class="final-box">Answer: \(y=\frac53\)</span>
+                </div>
+                <div class="qa-item qa-question">② \(\displaystyle f(x)=\frac{11x+2}{2x^3-1}\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">Denominator degree > numerator → limit 0.</span>
+                    <span class="final-box">Answer: \(y=0\)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== 4. DERIVATIVES ========== -->
+        <div class="section">
+            <div class="section-title">4. Derivatives <span class="badge">9 problems</span></div>
+            <div class="qa-grid">
+                <div class="qa-item qa-question">① \(y=4-x^2\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(y'=-2x\)</span><span class="final-box">\(y'=-2x\)</span></div>
+                <div class="qa-item qa-question">② \(g(t)=\frac1{t^2}\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(g(t)=t^{-2}\Rightarrow g'(t)=-2t^{-3}\)</span><span class="final-box">\(g'(t)=-\frac{2}{t^3}\)</span></div>
+                <div class="qa-item qa-question">③ \(f(x)=\frac{x}{2x+1}\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">Quotient rule: \(f'=\frac{1(2x+1)-x(2)}{(2x+1)^2}=\frac1{(2x+1)^2}\)</span><span class="final-box">\(f'(x)=\frac1{(2x+1)^2}\)</span></div>
+                <div class="qa-item qa-question">④ \(y=(2x+3)(5x^2-4x)\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">Expand: \(y=10x^3+7x^2-12x\) → \(y'=30x^2+14x-12\)</span><span class="final-box">\(y'=30x^2+14x-12\)</span></div>
+                <div class="qa-item qa-question">⑤ \(y=\frac{\sin x}{x}\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">Quotient: \(y'=\frac{x\cos x-\sin x}{x^2}\)</span><span class="final-box">\(y'=\frac{x\cos x-\sin x}{x^2}\)</span></div>
+                <div class="qa-item qa-question">⑥ \(y=(5x^3-x^4)^7\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">Chain: \(y'=7(5x^3-x^4)^6(15x^2-4x^3)\)</span><span class="final-box">\(y'=7(5x^3-x^4)^6(15x^2-4x^3)\)</span></div>
+                <div class="qa-item qa-question">⑦ \(y^2=x\) (implicit)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(2y y'=1 \Rightarrow y'=\frac1{2y}\)</span><span class="final-box">\(y'=\frac1{2y}\)</span></div>
+                <div class="qa-item qa-question">⑧ \(x^2+y^2=25\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(2x+2y y'=0 \Rightarrow y'=-\frac{x}{y}\)</span><span class="final-box">\(y'=-\frac{x}{y}\)</span></div>
+                <div class="qa-item qa-question">⑨ \(y^2=x^2+\sin(xy)\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(2y y'=2x+\cos(xy)(y+xy')\)</span><span class="step">\(y'(2y-x\cos(xy))=2x+y\cos(xy)\)</span><span class="step">\(\Rightarrow y'=\frac{2x+y\cos(xy)}{2y-x\cos(xy)}\)</span><span class="final-box">\(y'=\frac{2x+y\cos(xy)}{2y-x\cos(xy)}\)</span></div>
+            </div>
+        </div>
+
+        <!-- ========== 5. TANGENT SLOPE ========== -->
+        <div class="section">
+            <div class="section-title">5. Slope of Tangent Line <span class="badge">1 problem</span></div>
+            <div class="qa-grid">
+                <div class="qa-item qa-question">Slope of \(y=x+\frac9x\) at \(x=3\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">\(y'=1-\frac9{x^2}\). At \(x=3\): \(y'(3)=1-\frac99=0\).</span>
+                    <span class="final-box">Slope \(m=0\)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== 6. CRITICAL POINTS ========== -->
+        <div class="section">
+            <div class="section-title">6. Critical Points &amp; Monotonicity <span class="badge">2 problems</span></div>
+            <div class="qa-grid">
+                <div class="qa-item qa-question">① \(f(x)=x^3-12x-5\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">\(f'(x)=3x^2-12=3(x-2)(x+2)\). Critical: \(x=-2,2\).</span>
+                    <span class="step">Increasing on \((-\infty,-2)\cup(2,\infty)\), decreasing on \((-2,2)\).</span>
+                    <span class="final-box">Critical: \(x=-2,2\). Inc: \((-\infty,-2)\cup(2,\infty)\); Dec: \((-2,2)\)</span>
+                </div>
+                <div class="qa-item qa-question">② \(f(x)=(x^2-3)e^x\)</div>
+                <div class="qa-item qa-answer">
+                    <span class="ans-label">Solution:</span>
+                    <span class="step">\(f'(x)=e^x(x^2+2x-3)=e^x(x+3)(x-1)\).</span>
+                    <span class="step">Since \(e^x>0\), critical points: \(x=-3,1\).</span>
+                    <span class="final-box">Answer: \(x=-3,\;1\)</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== 7. SEQUENCE TERMS ========== -->
+        <div class="section">
+            <div class="section-title">7. Sequence Terms <span class="badge">2 problems</span></div>
+            <p style="margin-bottom:1rem;">Evaluate for \(k=1\).</p>
+            <div class="qa-grid">
+                <div class="qa-item qa-question">① \(\frac42 \cos(k\pi)\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(2\cos(\pi)=-2\)</span><span class="final-box">\(-2\)</span></div>
+                <div class="qa-item qa-question">② \(\frac52 (-1)^{k+1}\sin(\frac{\pi}{k})\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(\frac52(-1)^2\sin(\pi)=0\)</span><span class="final-box">\(0\)</span></div>
+            </div>
+        </div>
+
+        <!-- ========== 8. DEFINITE INTEGRALS ========== -->
+        <div class="section">
+            <div class="section-title">8. Definite Integrals <span class="badge">4 problems</span></div>
+            <div class="qa-grid">
+                <div class="qa-item qa-question">① \(\displaystyle \int_{-4}^{0}\sqrt{16-x^2}\,dx\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">Quarter circle radius 4: \(\frac14\pi(4)^2=4\pi\)</span><span class="final-box">\(4\pi\)</span></div>
+                <div class="qa-item qa-question">② \(\displaystyle \int_{-2}^{1}|x|\,dx\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(\int_{-2}^0 -x dx + \int_0^1 x dx = 2+\frac12=\frac52\)</span><span class="final-box">\(\frac52\)</span></div>
+                <div class="qa-item qa-question">③ \(\displaystyle \int_{0}^{1}(x^3+1)^5(3x^2)\,dx\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(u=x^3+1,\ du=3x^2dx\), bounds 1→2: \(\int_1^2 u^5du = \frac{2^6-1}{6}=\frac{21}{2}\)</span><span class="final-box">\(\frac{21}{2}\)</span></div>
+                <div class="qa-item qa-question">④ \(\displaystyle \int_{-1}^{1}3x^2\sqrt{x^3+1}\,dx\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(u=x^3+1,\ du=3x^2dx\), bounds 0→2: \(\int_0^2 \sqrt{u}du = \frac{4\sqrt2}{3}\)</span><span class="final-box">\(\frac{4\sqrt2}{3}\)</span></div>
+            </div>
+        </div>
+
+        <!-- ========== 9. INDEFINITE INTEGRALS ========== -->
+        <div class="section">
+            <div class="section-title">9. Indefinite Integrals <span class="badge">4 problems</span></div>
+            <div class="qa-grid">
+                <div class="qa-item qa-question">① \(\displaystyle \int \sqrt{2x+1}\,dx\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(u=2x+1,\ du=2dx\) → \(\frac12\int u^{1/2}du = \frac13(2x+1)^{3/2}+C\)</span><span class="final-box">\(\frac13(2x+1)^{3/2}+C\)</span></div>
+                <div class="qa-item qa-question">② \(\displaystyle \int \sec^2(5t+1)\cdot5\,dt\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(u=5t+1,\ du=5dt\) → \(\int \sec^2 u\,du = \tan(5t+1)+C\)</span><span class="final-box">\(\tan(5t+1)+C\)</span></div>
+                <div class="qa-item qa-question">③ \(\displaystyle \int x^2 e^{x^3}\,dx\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(u=x^3,\ du=3x^2dx\) → \(\frac13 e^{x^3}+C\)</span><span class="final-box">\(\frac13 e^{x^3}+C\)</span></div>
+                <div class="qa-item qa-question">④ \(\displaystyle \int x\sqrt{2x+1}\,dx\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(u=2x+1,\ x=\frac{u-1}{2},\ dx=\frac{du}{2}\) → \(\frac14\int(u^{3/2}-u^{1/2})du = \frac{1}{10}(2x+1)^{5/2} - \frac{1}{6}(2x+1)^{3/2}+C\)</span><span class="final-box">\(\frac{1}{10}(2x+1)^{5/2} - \frac{1}{6}(2x+1)^{3/2}+C\)</span></div>
+            </div>
+        </div>
+
+        <!-- ========== 10. AREA ========== -->
+        <div class="section">
+            <div class="section-title">10. Area of Bounded Regions <span class="badge">4 problems</span></div>
+            <div class="qa-grid">
+                <div class="qa-item qa-question">① \(x=y^2,\ x=y^3,\ y\in[0,1]\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(\int_0^1(y^2-y^3)dy = \frac13-\frac14=\frac1{12}\)</span><span class="final-box">\(\frac1{12}\)</span></div>
+                <div class="qa-item qa-question">② \(y=x,\ y=1,\ y=\frac{x^2}{4}\) in Q1</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(x=y\) (left), \(x=2\sqrt y\) (right): \(\int_0^1(2\sqrt y - y)dy = \frac43-\frac12=\frac56\)</span><span class="final-box">\(\frac56\)</span></div>
+                <div class="qa-item qa-question">③ \(x=2y^2-2y,\ x=12y^2-12y^3,\ y\in[0,1]\)</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">\(\int_0^1[(12y^2-12y^3)-(2y^2-2y)]dy = \int_0^1(-12y^3+10y^2+2y)dy = -3+\frac{10}{3}+1 = \frac43\)</span><span class="final-box">\(\frac43\)</span></div>
+                <div class="qa-item qa-question">④ \(y=x^2,\ x+y=2\) in Q1</div>
+                <div class="qa-item qa-answer"><span class="ans-label">Solution:</span><span class="step">Intersection: \(x^2=2-x \Rightarrow x=1\). Area = \(\int_0^1(2-x-x^2)dx = 2-\frac12-\frac13=\frac76\)</span><span class="final-box">\(\frac76\)</span></div>
+            </div>
+        </div>
+
+        <!-- ========== NOTES ========== -->
+        <div class="note-box">
+            <p><strong>📝 Notes:</strong></p>
+            <ul>
+                <li>All solutions are fully derived step‑by‑step. If you see console warnings from <code>contentscript.js</code>, those come from a browser extension (e.g., MetaMask) and do not affect this page.</li>
+                <li>If MathJax still fails, try a different network or use a local installation. The page works even without MathJax (raw LaTeX will be visible), but equations render best with it.</li>
+            </ul>
+        </div>
+
+    </div>
+</body>
+</html>
